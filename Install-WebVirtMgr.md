@@ -76,7 +76,12 @@ wget -O /etc/nginx/conf.d/webvirt.conf "https://git.io/fpNhE"; nginx -t && nginx
 #killall python ; killall /usr/bin/python
 ## end supervisor##
 
+
+# on ubuntu
 usermod -a -G libvirtd www-data && id www-data
+# OR 
+# on debian
+usermod -a -G libvirt www-data && id www-data
 
 # run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
