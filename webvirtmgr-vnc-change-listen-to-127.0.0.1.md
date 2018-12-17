@@ -10,7 +10,7 @@ to
 ```
 <graphics type='%s' port='-1' autoport='yes'/>
 ```
-But it seems noVnc is not working with vnc listen on 127.0.0.1, I'm using socket connection, so I modified console/webvirtmgr-console and console/novncd from
+But it seems noVnc is not working with vnc listen on 127.0.0.1, I'm using socket connection, so I modified /var/www/webvirtmgr/console/webvirtmgr-console 
 ```
 elif console_socket or re.match('^127\.', console_host):
 ```
