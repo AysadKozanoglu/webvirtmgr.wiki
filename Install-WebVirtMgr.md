@@ -6,20 +6,11 @@ info: next steps installs webvirtMgr and KVM host server on the same server
 
 #### part 1
 
-one line kickstart script part 1
-```
-wget -O - https://git.io/fpAJH | sh
-```
-
-or install part 1 manually:
+install manually:
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
 #
-# Quick Launch Script part1:
-# wget -O - https://git.io/fpAJH | sh
-#
-#or do manually:
 
 # set locale en_EN
 wget -O - https://git.io/fpbwk | sh
@@ -34,31 +25,23 @@ wget -O - https://git.io/fpAfx | sudo sh
 # needed packages for webvirtmgr
 apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
 
-# ask to reboot server 
-wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
+#  reboot server 
+shutdown -r now
 
 # next step part 2
 
 ```
 
 #### part 2 
-(after reboot - script part 1 will do reboot after confirmation)
+(after reboot)
 
-one line kickstart script part 2
-```
-wget -O - https://git.io/fpAJA | sh
-```
 
-or install part 2  manually:
+install manually:
 
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
 #
-# Quick Launch Script part2
-#  wget -O - https://git.io/fpAJA | sh
-#
-#or do manually:
 
 cd /var/www
 
@@ -83,16 +66,14 @@ rm /etc/nginx/sites-enabled/default
 # get webvirtmgr nginx config port 80
 wget -O /etc/nginx/conf.d/webvirt.conf "https://git.io/fpNhE"; nginx -t && nginx -s reload
 
-service supervisor stop
-
-# get supervisor config file
-wget -O /etc/supervisor/conf.d/webvirtmgr.conf "https://git.io/fpNhi"
-
-service supervisor start
-
-service supervisor status
-
-killall python ; killall /usr/bin/python
+## skip supervisor part ##
+#service supervisor stop
+##get supervisor config file
+#wget -O /etc/supervisor/conf.d/webvirtmgr.conf "https://git.io/fpNhi"
+#service supervisor start
+#service supervisor status
+#killall python ; killall /usr/bin/python
+## end supervisor##
 
 usermod -a -G libvirtd www-data && id www-data
 
