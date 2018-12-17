@@ -40,7 +40,7 @@ chown -R www-data:www-data /var/www/webvirtmgr
 
 rm /etc/nginx/sites-enabled/default
 
-# get webvirmgr nginx config
+# get webvirtmgr nginx config port 80
 wget -O /etc/nginx/conf.d/webvirt.conf "https://git.io/fpNhE"; nginx -t && nginx -s reload
 
 service supervisor stop
@@ -59,6 +59,11 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmg
 
 # run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/log/webvirtService.log 2>&1 & "  
+
+# download iso image debian stretch  for  webgui selection (storage > ISO)
+wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-9.6.0-amd64-netinst.iso
+
+
 ```
 
 ## Original Wiki
