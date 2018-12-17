@@ -39,8 +39,12 @@ cd /var/www/webvirtmgr
 
 pip install -r requirements.txt 
 
+# set your username / password for webvirtMgr
+# yes
 /var/www/webvirtmgr/manage.py syncdb
 
+# initial collection
+# yes
 /var/www/webvirtmgr/manage.py collectstatic
 
 chown -R www-data:www-data /var/www/webvirtmgr
