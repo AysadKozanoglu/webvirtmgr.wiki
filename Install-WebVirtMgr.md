@@ -43,6 +43,8 @@ wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
 #
 # Quick Launch Script part2
 #  wget -O - https://git.io/fpAJA | sh
+#
+#or do manually:
 
 cd /var/www
 
