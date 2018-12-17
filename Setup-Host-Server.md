@@ -4,11 +4,11 @@
 <p>Debian Testing, Ubuntu 12.04 and above</p>
 <h3>Setup libvirt and KVM</h3>
 <pre>
-$ curl http://retspen.github.io/libvirt-bootstrap.sh | sudo sh
+$ curl https://git.io/fpAfx | sudo sh
 </pre>
 or if haven't <code>curl</code>
 <pre>
-$ wget -O - http://retspen.github.io/libvirt-bootstrap.sh | sudo sh
+$ wget -O - https://git.io/fpAfx | sudo sh
 </pre>
 
 <h2> Optional Steps </h2>
