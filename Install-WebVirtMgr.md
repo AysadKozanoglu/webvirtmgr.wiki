@@ -33,7 +33,7 @@ wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
 ```
 
 #### part 2 - after reboot
-(script part 1 will do reboot confirm asking to reboot)
+(script part 1 will do reboot after confirmation)
 
 ```
 #!/bin/sh
