@@ -11,7 +11,7 @@ onliner kickstart auto installer script part1 (recommended)
  wget -O part1.sh https://git.io/fpAJH && sh part1.sh
 ```
 
-or install manually:
+or install part1 manually:
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
@@ -63,7 +63,7 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmg
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 & "
 ```
 
-or install manually:
+or install part2 manually:
 
 ```
 #!/bin/sh
