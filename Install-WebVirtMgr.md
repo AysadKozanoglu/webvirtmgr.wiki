@@ -69,6 +69,8 @@ service supervisor status
 
 killall python ; killall /usr/bin/python
 
+usermod -a -G libvirtd www-data && id www-data
+
 # run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
 
