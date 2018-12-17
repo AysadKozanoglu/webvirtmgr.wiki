@@ -1,6 +1,6 @@
 Machines created by webvirtcloud and webvirtmgr is setting vnc listen on 0.0.0.0, I think it's not safe.
 
-I have modified vrtManager/create.py from
+I have modified /var/www/webvirtmgr/vrtManager/create.py from
 ```
 <graphics type='%s' port='-1' autoport='yes' listen='0.0.0.0'>
     <listen type='address' address='0.0.0.0'/>
