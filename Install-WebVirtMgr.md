@@ -1,6 +1,6 @@
 ## 1. Installation
 
-### On ubuntu 16.04 (tested prod)
+### tested On ubuntu 16.04 (prod) and debian jessie 8.10 (prod)
 
 info: next steps installs webvirtMgr and KVM host server on the same server
 
