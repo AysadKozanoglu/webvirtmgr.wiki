@@ -20,6 +20,9 @@ apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor ng
 
 # ask to reboot server 
 wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
+
+# next step part 2
+
 ```
 
 #### part 2 - after reboot
@@ -67,7 +70,7 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserv
 # download iso image debian stretch  for  webgui selection (storage > ISO)
 wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-9.6.0-amd64-netinst.iso
 
-
+# end of installation open in browser your ip or fpdn(if server_name configured in nginx conf)
 ```
 
 ## Original Wiki
