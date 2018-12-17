@@ -6,8 +6,12 @@
 info: next steps installs webvirtMgr and KVM host server on the same server
 
 #### part 1
+onliner kickstart auto installer script part1 (recommended)
+```
+ wget -O part1.sh https://git.io/fpAJH && sh part1.sh
+```
 
-install manually:
+or install manually:
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
@@ -37,7 +41,29 @@ shutdown -r now
 (after reboot)
 
 
-install manually:
+onliner kickstart auto installer script part2 (recommended)
+```
+wget -O part2.sh https://git.io/fpAJA && sh part2.sh
+
+# set your username / password for webvirtMgr
+# yes
+/var/www/webvirtmgr/manage.py syncdb
+
+# initial collection
+# yes
+/var/www/webvirtmgr/manage.py collectstatic
+
+chown -R www-data:www-data /var/www/webvirtmgr
+
+# START SERVICES
+# webvirtmgr-console (novnc) run as user www-data 
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
+
+# webvirt WEBGUI run as user www-data 
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 & "
+```
+
+or install manually:
 
 ```
 #!/bin/sh
@@ -51,16 +77,6 @@ git clone git://github.com/retspen/webvirtmgr.git
 cd /var/www/webvirtmgr
 
 pip install -r requirements.txt 
-
-# set your username / password for webvirtMgr
-# yes
-/var/www/webvirtmgr/manage.py syncdb
-
-# initial collection
-# yes
-/var/www/webvirtmgr/manage.py collectstatic
-
-chown -R www-data:www-data /var/www/webvirtmgr
 
 rm /etc/nginx/sites-enabled/default
 
@@ -76,12 +92,22 @@ wget -O /etc/nginx/conf.d/webvirt.conf "https://git.io/fpNhE"; nginx -t && nginx
 #killall python ; killall /usr/bin/python
 ## end supervisor##
 
+# set your username / password for webvirtMgr
+# yes
+/var/www/webvirtmgr/manage.py syncdb
+
+# initial collection
+# yes
+/var/www/webvirtmgr/manage.py collectstatic
+
+chown -R www-data:www-data /var/www/webvirtmgr
 
 # on ubuntu
-usermod -a -G libvirtd www-data && id www-data
-# OR 
-# on debian
-usermod -a -G libvirt www-data && id www-data
+# usermod -a -G libvirtd www-data && id www-data
+# OR  on debian
+# usermod -a -G libvirt www-data && id www-data
+
+cat /etc/group | grep libvirtd > /dev/null && usermod -a -G libvirtd www-data && id www-data || usermod -a -G libvirt www-data && id www-data
 
 # run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
@@ -92,7 +118,8 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserv
 # download iso image debian stretch  for  webgui selection (storage > ISO)
 wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-9.6.0-amd64-netinst.iso
 
-# end of installation open in browser your ip or fpdn(if server_name configured in nginx conf)
+# end of installation 
+# open in browser your ip or fpdn(if server_name configured in nginx conf)
 ```
 
 [see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
