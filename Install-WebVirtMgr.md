@@ -37,6 +37,9 @@ wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
+#
+# Quick Launch Script part2
+#  wget -O - https://git.io/fpAJA | sh
 
 cd /var/www
 
