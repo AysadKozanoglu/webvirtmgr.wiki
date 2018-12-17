@@ -1,6 +1,5 @@
-Install Host Server
+[install KVM Host Server](https://github.com/AysadKozanoglu/webvirtmgr/wiki/Setup-Host-Server)
 
-<https://github.com/AysadKozanoglu/webvirtmgr/wiki/Setup-Host-Server>
+[install WebvirtMgr](https://github.com/AysadKozanoglu/webvirtmgr/wiki/Install-WebVirtMgr)
 
-Install webvirtmgr
-<https://github.com/AysadKozanoglu/webvirtmgr/wiki/Install-WebVirtMgr>
+
