@@ -2,6 +2,8 @@
 
 ### On ubuntu 16.04 (tested prod)
 
+info: next steps installs webvirtMgr and KVM host server on the same server
+
 #### part 1
 ```
 #!/bin/sh
