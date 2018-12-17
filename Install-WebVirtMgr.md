@@ -5,6 +5,13 @@
 info: next steps installs webvirtMgr and KVM host server on the same server
 
 #### part 1
+
+one line kickstart script part 1
+```
+wget -O - https://git.io/fpAJH | sh
+```
+
+or install part 1 manually:
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
@@ -34,8 +41,15 @@ wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
 
 ```
 
-#### part 2 - after reboot
-(script part 1 will do reboot after confirmation)
+#### part 2 
+(after reboot - script part 1 will do reboot after confirmation)
+
+one line kickstart script part 2
+```
+wget -O - https://git.io/fpAJA | sh
+```
+
+or install part 2  manually:
 
 ```
 #!/bin/sh
