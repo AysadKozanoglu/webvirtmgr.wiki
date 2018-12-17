@@ -17,7 +17,7 @@ apt update
 # install KVM HOST libvirt  server headless 
 wget -O - https://git.io/fpAfx | sudo sh
 
-# requipments for webvirtmgr
+# needed packages for webvirtmgr
 apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
 
 # ask to reboot server 
