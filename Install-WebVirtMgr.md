@@ -11,35 +11,8 @@ onliner kickstart auto installer script part1 (recommended)
  wget -O part1.sh https://git.io/fpAJH && sh part1.sh
 ```
 
-or install part1 manually:
-```
-#!/bin/sh
-# Author: Aysad Kozanoglu
-#
-
-# set locale en_EN
-wget -O - https://git.io/fpbwk | sh
-
-bash -x /etc/bash.bashrc
-
-apt update
-
-# install KVM HOST libvirt  server headless 
-wget -O - https://git.io/fpAfx | sudo sh
-
-# needed packages for webvirtmgr
-apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
-
-#  reboot server 
-shutdown -r now
-
-# next step part 2
-
-```
-
 #### part 2 
 (after reboot)
-
 
 onliner kickstart auto installer script part2 (recommended)
 ```
@@ -65,8 +38,35 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmg
 # webvirt WEBGUI run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/www/webvirtmgr/webService.log 2>&1 & "
 ```
+## Manually install part1 and part2
 
-or install part2 manually:
+install part1 manually:
+```
+#!/bin/sh
+# Author: Aysad Kozanoglu
+#
+
+# set locale en_EN
+wget -O - https://git.io/fpbwk | sh
+
+bash -x /etc/bash.bashrc
+
+apt update
+
+# install KVM HOST libvirt  server headless 
+wget -O - https://git.io/fpAfx | sudo sh
+
+# needed packages for webvirtmgr
+apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
+
+#  reboot server 
+shutdown -r now
+
+# next step part 2
+
+```
+
+part2 manually install:
 
 ```
 #!/bin/sh
