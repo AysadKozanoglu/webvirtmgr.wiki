@@ -1,10 +1,9 @@
 
 [install WebvirtMgr Web gui + KVM full headless Virtualisation Server (hostserver)](https://github.com/AysadKozanoglu/webvirtmgr/wiki/Install-WebVirtMgr)
 
+[install only KVM Host Server to attach to webvirtMgr Web gui](https://github.com/AysadKozanoglu/webvirtmgr/wiki/Setup-Host-Server)
 
-<h3>if only to install Host Server (multiple virtualisations Host Server)</h3>
-
-[install KVM Host Server to attach to webvirtMgr Web gui](https://github.com/AysadKozanoglu/webvirtmgr/wiki/Setup-Host-Server)
+[screenshots of webvirtMgr + kvm Hostserver](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
 
 
 
