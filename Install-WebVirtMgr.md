@@ -38,6 +38,12 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmg
 # webvirt WEBGUI run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/www/webvirtmgr/webService.log 2>&1 & "
 ```
+
+ready to go. login to your webgui panel with ip or fqdn
+
+[see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
+
+
 ## Manually install part1 and part2
 
 install part1 manually:
@@ -124,10 +130,6 @@ wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdima
 # end of installation 
 # open in browser your ip or fpdn(if server_name configured in nginx conf)
 ```
-
-[see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
-
-
 
 ## Original Wiki from retspen repo
 <https://github.com/retspen/webvirtmgr/wiki/Install-WebVirtMgr>
