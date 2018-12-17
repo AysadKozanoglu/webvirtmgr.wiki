@@ -14,8 +14,8 @@ wget -O - https://git.io/fpbwk | sh
 
 apt update
 
-# install livirt headless 
-wget -O - http://retspen.github.io/libvirt-bootstrap.sh | sudo sh
+# install KVM HOST libvirt  server headless 
+wget -O - https://git.io/fpAfx | sudo sh
 
 # requipments for webvirtmgr
 apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
