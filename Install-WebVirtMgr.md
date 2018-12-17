@@ -44,7 +44,9 @@ shutdown -r now
 onliner kickstart auto installer script part2 (recommended)
 ```
 wget -O part2.sh https://git.io/fpAJA && sh part2.sh
-
+```
+#### part 2 - finalize
+```
 # set your username / password for webvirtMgr
 # yes
 /var/www/webvirtmgr/manage.py syncdb
@@ -54,7 +56,9 @@ wget -O part2.sh https://git.io/fpAJA && sh part2.sh
 /var/www/webvirtmgr/manage.py collectstatic
 
 chown -R www-data:www-data /var/www/webvirtmgr
-
+```
+#### part 2 start services
+```
 # START SERVICES
 # webvirtmgr-console (novnc) run as user www-data 
 sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
