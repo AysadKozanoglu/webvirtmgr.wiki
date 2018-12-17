@@ -11,6 +11,9 @@ or if haven't <code>curl</code>
 $ wget -O - https://git.io/fpAfx | sudo sh
 </pre>
 
+<h3>see also for manually install kvm  </h3>
+https://github.com/AysadKozanoglu/KVM_Virtualisation
+
 <h2> Optional Steps </h2>
 <h3>Configuring the firewall</h3>
 <h4>CentOS 6, Fedora 18, RedHat EL6</h4>
