@@ -12,7 +12,7 @@ info: next steps installs webvirtMgr and KVM host server on the same server
 # set locale en_EN
 wget -O - https://git.io/fpbwk | sh
 
-/etc/bash.bashrc
+bash -x /etc/bash.bashrc
 
 apt update
 
