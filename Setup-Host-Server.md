@@ -12,7 +12,7 @@ $ wget -O - https://git.io/fpAfx | sudo sh
 </pre>
 
 <h3>see also for manually install kvm  </h3>
-[KVM full headless install ubuntu16.04](https://github.com/AysadKozanoglu/KVM_Virtualisation)
+<a href="https://github.com/AysadKozanoglu/KVM_Virtualisation)"> KVM full headless install ubuntu16.04 </a>
 
 <h2> Optional Steps </h2>
 <h3>Configuring the firewall</h3>
