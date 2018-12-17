@@ -22,7 +22,7 @@ apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor ng
 wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
 ```
 
-### part 2 - after reboot
+#### part 2 - after reboot
 
 ```
 #!/bin/sh
