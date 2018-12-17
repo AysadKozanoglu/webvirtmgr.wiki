@@ -110,7 +110,9 @@ wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdima
 
 [see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
 
-## Original Wiki
+
+
+## Original Wiki from retspen repo
 <https://github.com/retspen/webvirtmgr/wiki/Install-WebVirtMgr>
 
 ### Fedora 17
