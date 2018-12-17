@@ -70,10 +70,10 @@ service supervisor status
 killall python ; killall /usr/bin/python
 
 # run as user www-data 
-sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/log/webvirtService.log 2>&1 &" 
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 &" 
 
 # run as user www-data 
-sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/log/webvirtService.log 2>&1 & "  
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/www/webvirtmgr/webvirtmgrService.log 2>&1 & "  
 
 # download iso image debian stretch  for  webgui selection (storage > ISO)
 wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-9.6.0-amd64-netinst.iso
