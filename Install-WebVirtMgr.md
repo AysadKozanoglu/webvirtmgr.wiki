@@ -8,6 +8,9 @@ info: next steps installs webvirtMgr and KVM host server on the same server
 ```
 #!/bin/sh
 # Author: Aysad Kozanoglu
+#
+# Quick Launch Script part1:
+# wget -O - https://git.io/fpAJH | sh
 
 # set locale en_EN
 wget -O - https://git.io/fpbwk | sh
