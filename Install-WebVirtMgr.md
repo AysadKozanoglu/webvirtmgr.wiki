@@ -108,6 +108,8 @@ wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdima
 # end of installation open in browser your ip or fpdn(if server_name configured in nginx conf)
 ```
 
+[see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
+
 ## Original Wiki
 <https://github.com/retspen/webvirtmgr/wiki/Install-WebVirtMgr>
 
