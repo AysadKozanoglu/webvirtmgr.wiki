@@ -11,6 +11,8 @@ info: next steps installs webvirtMgr and KVM host server on the same server
 #
 # Quick Launch Script part1:
 # wget -O - https://git.io/fpAJH | sh
+#
+#or do manually:
 
 # set locale en_EN
 wget -O - https://git.io/fpbwk | sh
