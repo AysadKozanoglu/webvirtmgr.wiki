@@ -1,7 +1,68 @@
 ## 1. Installation
 
-### On ubuntu 16.04
+### On ubuntu 16.04 (tested prod)
+```
+#!/bin/sh
+# Author: Aysad Kozanoglu
 
+# set locale en_EN
+wget -O - https://git.io/fpbwk | sh
+
+/etc/bash.bashrc
+
+apt update
+
+# install livirt headless 
+wget -O - http://retspen.github.io/libvirt-bootstrap.sh | sudo sh
+
+# requipments for webvirtmgr
+apt-get install git python-pip python-libvirt python-libxml2 novnc supervisor nginx -y --yes
+
+# ask to reboot server 
+wget -qO reboot.sh https://git.io/fpNpo && chmod a+x reboot.sh ; sh reboot.sh
+
+
+# part 2 - after reboot
+
+cd /var/www
+
+git clone git://github.com/retspen/webvirtmgr.git
+
+cd /var/www/webvirtmgr
+
+pip install -r requirements.txt 
+
+/var/www/webvirtmgr/manage.py syncdb
+
+/var/www/webvirtmgr/manage.py collectstatic
+
+chown -R www-data:www-data /var/www/webvirtmgr
+
+rm /etc/nginx/sites-enabled/default
+
+# get webvirmgr nginx config
+wget -O /etc/nginx/conf.d/webvirt.conf "https://git.io/fpNhE"; nginx -t && nginx -s reload
+
+service supervisor stop
+
+# get supervisor config file
+wget -O /etc/supervisor/conf.d/webvirtmgr.conf "https://git.io/fpNhi"
+
+service supervisor start
+
+service supervisor status
+
+killall python ; killall /usr/bin/python
+
+# run as user www-data 
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/console/webvirtmgr-console >> /var/log/webvirtService.log 2>&1 &" 
+
+# run as user www-data 
+sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserver 127.0.0.1:8000 >> /var/log/webvirtService.log 2>&1 & "  
+```
+
+## Original Wiki
+<https://github.com/retspen/webvirtmgr/wiki/Install-WebVirtMgr>
 
 ### Fedora 17
 
