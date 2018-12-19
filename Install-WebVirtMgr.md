@@ -44,7 +44,7 @@ ready to go. login to your webgui panel with ip or fqdn
 [see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
 
 
-## Manually install part1 and part2
+## (optional) Manually install part1 and part2
 
 install part1 manually:
 ```
