@@ -6,7 +6,9 @@
 <pre>
 $ curl https://git.io/fpAfx | sudo sh
 </pre>
+
 or if haven't <code>curl</code>
+
 <pre>
 $ wget -O - https://git.io/fpAfx | sudo sh
 mkdir -p /var/www/webvirtmgr/images
