@@ -11,6 +11,17 @@ or if haven't <code>curl</code>
 $ wget -O - https://git.io/fpAfx | sudo sh
 </pre>
 
+Create ssh keys for user www-data on webvirtmgr server
+```
+chown -R www-data:www-data /var/www
+su -s /bin/bash www-data
+ssh-keygen
+cat /var/www/.ssh/id_rsa.pub
+```
+after generated keys copy the out from id_rsa.pub to your second HOST Server
+```/root/.ssh/authorized_keys```
+
+
 <h3>see also for manually install kvm  </h3>
 <a href="https://github.com/AysadKozanoglu/KVM_Virtualisation"> KVM full headless install ubuntu16.04 </a>
 
