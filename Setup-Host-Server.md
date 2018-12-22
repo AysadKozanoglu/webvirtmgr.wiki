@@ -9,6 +9,8 @@ $ curl https://git.io/fpAfx | sudo sh
 or if haven't <code>curl</code>
 <pre>
 $ wget -O - https://git.io/fpAfx | sudo sh
+mkdir -p /var/www/webvirtmgr/images
+wget -qO /var/www/webvirtmgr/images/debian-9.6.0-amd64-netinst.iso https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-9.6.0-amd64-netinst.iso
 </pre>
 
 Create ssh keys for user www-data on webvirtmgr server
