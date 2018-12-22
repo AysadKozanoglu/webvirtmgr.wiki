@@ -18,7 +18,7 @@ su -s /bin/bash www-data
 ssh-keygen
 cat /var/www/.ssh/id_rsa.pub
 ```
-after generated keys copy the out from id_rsa.pub to your second HOST Server
+after generated keys copy the output from id_rsa.pub to your second HOST Server
 ```/root/.ssh/authorized_keys```
 
 
