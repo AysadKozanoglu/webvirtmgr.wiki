@@ -6,7 +6,7 @@
 
 [screenshots of webvirtMgr + kvm Hostserver](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
 
-[youtube howto DEMO](https://youtu.be/u-Ll9SFgRb4)
+[youtube howto DEMO](https://www.youtube.com/watch?v=8IuuAt57oQE)
 
 
 
