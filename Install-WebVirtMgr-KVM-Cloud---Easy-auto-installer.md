@@ -9,7 +9,7 @@ info: next steps installs webvirtMgr and KVM host server on the same server
 #### part 1
 oneliner kickstart auto installer script part1 (recommended)
 ```
- wget -O part1.sh https://git.io/fpAJH && sh part1.sh
+ wget -O part1.sh https://git.io/fpAJH && bash part1.sh
 ```
 
 #### part 2 
