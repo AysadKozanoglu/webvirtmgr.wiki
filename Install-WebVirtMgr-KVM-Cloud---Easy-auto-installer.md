@@ -43,7 +43,8 @@ ready to go. login to your webgui panel with ip or fqdn
 
 [see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
 
-Troubleshoot
+### Troubleshoot
+
 on Debian 9 stretch
 if you get the following error after add KVM host over gui
 ```
