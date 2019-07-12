@@ -42,3 +42,18 @@ sudo  -u www-data bash -c "/usr/bin/python /var/www/webvirtmgr/manage.py runserv
 ready to go. login to your webgui panel with ip or fqdn
 
 [see screenshots](https://github.com/AysadKozanoglu/webvirtmgr/wiki/screenshots)
+
+Troubleshoot
+on Debian 9 stretch
+if you get the following error after add KVM host over gui
+```
+ authentication unavailable: no polkit agent available to authenticate action 'org.libvirt.unix.manage' 
+```
+then edit ```/etc/libvirt/libvirtd.conf``` and set auth_unix_rw to none  
+```
+auth_unix_rw = "none"
+```
+restart libvirt 
+```
+/etc/init.d/libvirtd restart
+```
