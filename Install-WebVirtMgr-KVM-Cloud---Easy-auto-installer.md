@@ -1,8 +1,8 @@
 ## 1. Installation
 
-### tested On ubuntu 16.04 (prod) 
-### tested debian jessie 8.10 (prod)
-### tested debian Stretch 9 (prod)
+### tested On ubuntu 16.04 xeial , 18.04 bionic(prod) 
+### tested debian jessie 8.10, stretch 9 (prod)
+
 
 info: next steps installs webvirtMgr and KVM host server on the same server
 
