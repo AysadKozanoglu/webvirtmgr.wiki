@@ -45,8 +45,7 @@ ready to go. login to your webgui panel with ip or fqdn
 
 ### Troubleshoot
 
-on Debian 9 stretch
-if you get the following error after add KVM host over gui
+fixing the authentication error (unix socket)
 ```
  authentication unavailable: no polkit agent available to authenticate action 'org.libvirt.unix.manage' 
 ```
@@ -54,7 +53,7 @@ then edit ```/etc/libvirt/libvirtd.conf``` and set auth_unix_rw to none
 ```
 auth_unix_rw = "none"
 ```
-restart libvirt 
+restart libvirtd
 ```
 /etc/init.d/libvirtd restart
 ```
