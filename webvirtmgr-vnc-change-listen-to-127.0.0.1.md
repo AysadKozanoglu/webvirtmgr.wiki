@@ -16,6 +16,6 @@ elif console_socket or re.match('^127\.', console_host):
 ```
 to
 ```
-elif console_socket or (re.match('^127\.', console_host) and conntype != CONN_SOCKET):
+elif console_socket or re.match('^127\.', console_host) and conntype != CONN_SOCKET:
 ```
 and everything works fine
